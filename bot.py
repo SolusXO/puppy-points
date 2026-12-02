@@ -118,7 +118,8 @@ async def private_error(interaction: discord.Interaction, message: str) -> None:
 def has_staff_access(interaction: discord.Interaction, role_ids: frozenset[int]) -> bool:
     member = interaction.user
     return isinstance(member, discord.Member) and (
-        member.guild_permissions.administrator
+        # Discord resolves the caller's permissions when it sends the interaction.
+        interaction.permissions.administrator
         or any(role.id in role_ids for role in member.roles)
     )
 

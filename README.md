@@ -2,6 +2,8 @@
 
 Puppy Points is a Discord bot for manually awarding and removing points. It runs as a dedicated non-root user inside a Debian 12 or Debian 13 Proxmox LXC container. Each Discord server has its own balances and transaction history in SQLite. A member's balance starts at zero, may go below zero, and follows their Discord user ID through name changes.
 
+For Windows, download `puppy-points-windows.zip` from the latest release and follow the Windows setup guide included in the ZIP. [GitHub Releases](https://github.com/SolusXO/puppy-points/releases/latest)
+
 ## 1. Create the Proxmox container
 
 1. In the Proxmox web interface, select the node and a storage that accepts container templates, typically **local**. Open **CT Templates** → **Templates** and download a **Debian 12 standard** or **Debian 13 standard** template.

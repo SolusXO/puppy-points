@@ -285,7 +285,7 @@ install_main() {
     export LC_ALL=C
     (($# == 0)) || die 'Usage: bash install.sh'
     printf '%s\n' '========================================' '       Puppy Points Bot Installer' \
-        '                v1.0.0' '========================================'
+        '                v1.0.1' '========================================'
     require_root_and_systemd
     [[ -r /etc/os-release ]] || die 'Unable to determine the operating system.'
     # shellcheck source=/dev/null
